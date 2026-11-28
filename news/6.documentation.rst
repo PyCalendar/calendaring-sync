@@ -1,1 +1,0 @@
-Added a design page that walks through one sync with state diagrams, a page on how each adapter maps its protocol onto that design, a glossary of sync terms, and a server compatibility reference.

@@ -1,1 +1,0 @@
-The public methods of :class:`~calendaring_sync.replica.Replica`, :class:`~calendaring_sync.session.Session`, the stores and the adapters, and the values an adapter or application builds, check their argument types and raise :exc:`TypeError` for a wrong one; a subclass of ``str`` or ``int``, such as an enum, counts as wrong.

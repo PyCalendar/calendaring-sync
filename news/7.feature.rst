@@ -1,1 +1,0 @@
-Added :class:`~calendaring_sync.replica.Replica`, which keeps each scope's sync token and records in a :class:`~calendaring_sync.store.memory.MemoryStore` or :class:`~calendaring_sync.store.sqlite.SQLiteStore` and applies each change set in one transaction. Every change a sync makes goes into a change feed that your application reads from its own cursor.

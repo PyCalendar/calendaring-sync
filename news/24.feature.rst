@@ -1,1 +1,0 @@
-In :class:`~calendaring_sync.store.memory.MemoryStore` and :class:`~calendaring_sync.store.sqlite.SQLiteStore`, a read in another thread doesn't wait for a write, only for its commit. In SQLite's default journal mode, that commit waits for the reads, and the write holds its changes in memory until then: for a large listing, about as much again as its change set.

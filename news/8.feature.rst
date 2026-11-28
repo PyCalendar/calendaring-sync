@@ -1,1 +1,0 @@
-Added local edits and conflict detection: :class:`~calendaring_sync.replica.Replica` records your changes, deletes and creates, and stores a conflict wherever the server changed an object you also edited. Content is bytes, kept exactly as the server sent it.
