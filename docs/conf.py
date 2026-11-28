@@ -138,7 +138,7 @@ linkcheck_timeout = 10
 linkcheck_retries = 2
 
 intersphinx_mapping = {
-    "python": ("https://docs.python.org/3", None),
+    "python": ("https://docs.python.org/3/", None),
     "caldav": ("https://caldav.readthedocs.io/stable/", None),
     "calendaring_jmap": ("https://calendaring-jmap.readthedocs.io/en/stable/", None),
 }
