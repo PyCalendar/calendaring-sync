@@ -27,7 +27,7 @@ calendaring-sync follows the Python Calendaring Ecosystem's `AI policy <https://
 Set up
 ======
 
-You need `uv <https://docs.astral.sh/uv/>`_, which installs Python and the dependencies, along with Git and GNU Make. On Windows, run the commands below in Git Bash, and install Make with ``choco install make``. The integration tests also need `Docker Desktop <https://docs.docker.com/get-started/get-docker/>`_.
+You need `uv <https://docs.astral.sh/uv/>`_, which installs Python and the dependencies, along with Git and GNU Make. On Windows, run the commands below in Git Bash, and install Make with ``choco install make``. The integration tests also need `Docker Desktop <https://docs.docker.com/get-docker/>`_.
 
 .. code-block:: bash
 
