@@ -32,7 +32,9 @@ SPHINX_APIDOC_OPTIONS = ignore-module-all,members,show-inheritance
 TESTS           = src/calendaring_sync/tests
 INTEGRATION     = $(TESTS)/test_caldav_integration.py $(TESTS)/test_jmap_integration.py
 FIXTURES        = stalwart cyrus baikal
-VALEFILES       := $(shell find $(DOCS_DIR) -type f -name "*.rst" -print)
+# The news fragments too, so a fragment's wording is checked in its own pull
+# request rather than first in the change log a release builds.
+VALEFILES       := $(shell find $(DOCS_DIR) news/ -type f -name "*.rst" -print)
 VALEOPTS        ?=
 
 .PHONY: help
